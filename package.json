@@ -1,14 +1,18 @@
 {
   "dependencies": {
+    "@capacitor/android": "^7.6.11",
+    "@capacitor/core": "^7.6.11",
     "framer-motion": "^11.0.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
   },
   "devDependencies": {
+    "@capacitor/cli": "^7.6.11",
     "@tailwindcss/vite": "^4.0.0",
     "@vitejs/plugin-react": "^4.3.1",
     "playwright-core": "^1.66.1",
     "tailwindcss": "^4.0.0",
+    "typescript": "^5.9.3",
     "vite": "^5.4.0"
   },
   "name": "hisabpro-erp",
@@ -17,7 +21,9 @@
     "build": "vite build",
     "dev": "vite",
     "preview": "vite preview",
-    "test": "node tests/calc.test.mjs"
+    "test": "node tests/calc.test.mjs",
+    "cap:sync": "npm run build && npx cap sync android",
+    "cap:add": "npx cap add android"
   },
   "type": "module",
   "version": "1.0.0"
